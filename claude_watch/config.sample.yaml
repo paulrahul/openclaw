@@ -1,0 +1,24 @@
+telegram:
+  bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
+  allowed_user_ids:
+    - <telegram chat id>
+
+# Optional tmux socket (set to null to use default)
+tmux:
+  socket: null
+
+# Optional manual overrides: alias -> tmux target (session:window.pane)
+# Leave empty to rely entirely on auto-discovery.
+sessions: {}
+
+options:
+  capture_lines: 1200
+  response_timeout_seconds: 180
+  poll_interval_seconds: 2
+
+watcher:
+  enabled: true
+  interval_seconds: 300
+  initial_delay_seconds: 30
+  max_notification_chars: 3500
+  chat_ids: []  # optional override; defaults to telegram.allowed_user_ids
